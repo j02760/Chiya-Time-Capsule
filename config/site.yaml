@@ -97,7 +97,7 @@ featuredCategories:
   - link: note # 对应 categoryMap 中 筆記: note
     label: 筆記
     image: /img/a1.webp
-    description: 技術筆記、學習筆記
+    description: 技術、學習筆記
   - link: games # 对应 categoryMap 中 遊戲: games
     label: 遊戲
     image: /img/a2.webp
@@ -423,7 +423,7 @@ editor:
 # 删除整个 colophon 段落即可关闭此功能
 # -----------------------------------------------------------------------------
 colophon:
-  enabled: true
+  enabled: false
   defaults: [handwritten] # 没写执笔的文章默认显示「手写」
   groups:
     authorship:
